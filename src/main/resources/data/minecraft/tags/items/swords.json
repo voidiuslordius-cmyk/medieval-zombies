@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "medievalzombies:wooden_spear",
+    "medievalzombies:iron_spear",
+    "medievalzombies:diamond_spear",
+    "medievalzombies:iron_longsword",
+    "medievalzombies:diamond_longsword",
+    "medievalzombies:iron_greatsword",
+    "medievalzombies:diamond_greatsword",
+    "medievalzombies:iron_scimitar",
+    "medievalzombies:diamond_scimitar",
+    "medievalzombies:iron_mace",
+    "medievalzombies:diamond_mace"
+  ]
+}

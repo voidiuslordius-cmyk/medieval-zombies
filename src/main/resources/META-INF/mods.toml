@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="medievalzombies"
+version="1.0.0"
+displayName="Medieval Zombies"
+description="Medieval zombie varieties, weapons, armor, early defenses and scaling difficulty."
+
+[[dependencies.medievalzombies]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.medievalzombies]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
